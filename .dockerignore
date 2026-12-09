@@ -1,0 +1,11 @@
+node_modules
+dist
+.env
+.env.*
+config.yaml
+k8s
+docs
+tests
+.git
+.claude
+*.md

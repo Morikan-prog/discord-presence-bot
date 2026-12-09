@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: presence-bot-config
+data:
+  # 実際のID値に書き換える(トークンは含めない)
+  config.yaml: |
+    guildId: "123456789012345678"
+    notifyChannelId: "123456789012345678"
+    watch:
+      - userId: "111111111111111111"
+        label: Alice
+        notifyOn: [online, offline]
+    debounceSeconds: 30
+    cooldownSeconds: 300

@@ -1,0 +1,8 @@
+.env
+config.yaml
+node_modules/
+dist/
+*.log
+*.db
+k8s/secret.yaml
+kubeconfig*

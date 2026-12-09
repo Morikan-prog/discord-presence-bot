@@ -1,0 +1,8 @@
+guildId: "123456789012345678"
+notifyChannelId: "123456789012345678"
+watch:
+  - userId: "111111111111111111"
+    label: Alice
+    notifyOn: [online, offline]
+debounceSeconds: 30
+cooldownSeconds: 300
